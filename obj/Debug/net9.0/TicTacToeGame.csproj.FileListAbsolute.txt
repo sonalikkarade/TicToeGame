@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.exe
+C:\Users\HP\Desktop\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.deps.json
+C:\Users\HP\Desktop\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.runtimeconfig.json
+C:\Users\HP\Desktop\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.dll
+C:\Users\HP\Desktop\TicTacToeGame\bin\Debug\net9.0\TicTacToeGame.pdb
+C:\Users\HP\Desktop\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.AssemblyInfo.cs
+C:\Users\HP\Desktop\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.dll
+C:\Users\HP\Desktop\TicTacToeGame\obj\Debug\net9.0\refint\TicTacToeGame.dll
+C:\Users\HP\Desktop\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.pdb
+C:\Users\HP\Desktop\TicTacToeGame\obj\Debug\net9.0\TicTacToeGame.genruntimeconfig.cache
+C:\Users\HP\Desktop\TicTacToeGame\obj\Debug\net9.0\ref\TicTacToeGame.dll
